@@ -178,7 +178,7 @@ void min_max_3_finder(value_details min_values[3], value_details max_values[3], 
     }
 
     /// Now we check all the other values!
-    for(int i=1; i<value_counters.size; i++){
+    for(size_t i=1; i<value_counters.size; i++){
 
         /// MIN. :
         // Min: N.1
